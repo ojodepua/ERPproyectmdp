@@ -1,0 +1,26 @@
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias y build
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Backups de base de datos (pueden contener datos reales)
+backups/*
+!backups/.gitkeep
+
+# Worktrees de git creados por los agentes
+.worktrees/
+worktrees/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
